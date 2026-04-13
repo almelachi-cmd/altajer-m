@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta property="og:title" content="جهاز بايدر - حركة القدم واليدين">
+    <meta property="og:description" content="سعر خاص 60,000 دينار شامل التوصيل. دعم لكبار السن ومرضى السكر والمفاصل. اطلب الآن!">
+    <meta property="og:image" content="https://placehold.co/600x400/1e3a8a/white?text=جهاز+بايدر">
+    <meta property="og:url" content="https://your-site.com">
+    <meta property="og:type" content="product">
+    <title>متجر بايدر | جهاز تمرين اليد والقدم</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+        }
+        body {
+            background: linear-gradient(145deg, #eef2ff 0%, #d9e4ff 100%);
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        /* بطاقة المنتج */
+        .product-card {
+            background: white;
+            border-radius: 48px;
+            overflow: hidden;
+            box-shadow: 0 25px 45px -12px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+        }
+        .product-grid {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .media-section {
+            flex: 1;
+            background: #f8fafc;
+            padding: 30px;
+            text-align: center;
+        }
+        .media-container {
+            background: #e2e8f0;
+            border-radius: 32px;
+            overflow: hidden;
+            margin-bottom: 15px;
+            max-height: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .media-container img, .media-container video {
+            width: 100%;
+            max-height: 350px;
+            object-fit: contain;
+            background: #000;
+        }
+        .media-controls {
+            margin-top: 15px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .media-controls button, .share-buttons button {
+            background: #1e40af;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 40px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+        .media-controls button:hover, .share-buttons button:hover {
+            background: #0f2f7a;
+        }
+        .info-section {
+            flex: 1;
+            padding: 40px 30px;
+        }
+        .badge {
+            background: #1e3a8a;
+            color: white;
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 60px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 16px;
+            color: #0a2540;
+        }
+        .price-box {
+            background: #f1f5f9;
+            border-radius: 32px;
+            padding: 16px 20px;
+            margin: 20px 0;
+            display: inline-block;
+            width: 100%;
+        }
+        .old-price {
+            font-size: 1.3rem;
+            color: #64748b;
+            text-decoration: line-through;
+            margin-left: 15px;
+            cursor: pointer;
+        }
+        .new-price {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #0f3b6f;
+            cursor: pointer;
+        }
+        .stock-counter {
+            background: #fee2e2;
+            border-radius: 28px;
+            padding: 12px 20px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            font-weight: bold;
+            color: #991b1b;
+        }
+        .stock-number {
+            font-size: 2rem;
+            font-weight: 800;
+            background: white;
+            padding: 5px 15px;
+            border-radius: 60px;
+            color: #dc2626;
+        }
+        .share-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        .booking-form {
+            background: white;
+            border-radius: 48px;
+            padding: 40px;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 8px;
+            color: #0f2b40;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid #e2e8f0;
+            border-radius: 28px;
+            font-size: 1rem;
+            transition: 0.2s;
+        }
+        input:focus, select:focus {
+            border-color: #2563eb;
+            outline: none;
+        }
+        .submit-btn {
+            background: #25D366;
+            color: white;
+            width: 100%;
+            padding: 16px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 44px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: 0.2s;
+        }
+        .submit-btn:hover {
+            background: #128C7E;
+            transform: scale(1.01);
+        }
+        .edit-note {
+            background: #fff7ed;
+            border-radius: 32px;
+            padding: 15px;
+            margin-top: 20px;
+            text-align: center;
+            font-size: 0.85rem;
+            border: 1px dashed #f59e0b;
+        }
+        footer {
+            text-align: center;
+            color: #334155;
+            font-size: 0.8rem;
+            margin-top: 20px;
+        }
+        @media (max-width: 700px) {
+            .info-section, .booking-form { padding: 25px; }
+            h1 { font-size: 1.5rem; }
+            .stock-number { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="product-card">
+        <div class="product-grid">
+            <div class="media-section">
+                <div class="media-container" id="mediaContainer">
+                    <img id="mainMedia" src="https://placehold.co/600x400/1e3a8a/white?text=صورة+المنتج" alt="جهاز بايدر">
+                </div>
+                <div class="media-controls">
+                    <button id="changeImageBtn"><i class="fas fa-image"></i> تغيير الصورة</button>
+                    <button id="changeVideoBtn"><i class="fas fa-video"></i> تغيير الفيديو</button>
+                </div>
+                <div class="edit-note">
+                    📌 الصورة حتى 5 ميجابايت - الفيديو حتى 650 ميجابايت. اضغط على الأزرار لتغيير الملف.
+                </div>
+            </div>
+            <div class="info-section">
+                <div class="badge">🔥 عرض خاص شامل التوصيل 🔥</div>
+                <h1>جهاز بايدر لحركة القدم والأيدي</h1>
+                <div class="price-box">
+                    <span class="old-price" id="oldPriceDisplay">70,000 د.ع</span>
+                    <span class="new-price" id="newPriceDisplay">60,000 د.ع</span>
+                </div>
+                <div class="stock-counter">
+                    <i class="fas fa-boxes"></i>
+                    <span>الكمية المتبقية:</span>
+                    <span class="stock-number" id="stockCount">50</span>
+                    <span>قطعة</span>
+                </div>
+                <div class="edit-note">
+                    💡 <strong>نصيحة:</strong> اضغط مرتين (double-click) على السعر القديم أو الجديد لتعديله مباشرة.
+                </div>
+                <!-- أزرار المشاركة الاجتماعية -->
+                <div class="share-buttons">
+                    <button onclick="shareOnFacebook()"><i class="fab fa-facebook"></i> فيسبوك</button>
+                    <button onclick="shareOnTikTok()"><i class="fab fa-tiktok"></i> تيك توك</button>
+                    <button onclick="shareOnWhatsApp()"><i class="fab fa-whatsapp"></i> واتساب</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- نموذج الحجز -->
+    <div class="booking-form">
+        <h2 style="text-align:center; margin-bottom:25px;">📋 احجز جهازك الآن</h2>
+        <form id="bookingForm">
+            <div class="form-group">
+                <label>الاسم الكامل <span style="color:red;">*</span></label>
+                <input type="text" id="fullName" required placeholder="مثال: أحمد محمود علي">
+            </div>
+            <div class="form-group">
+                <label>رقم الهاتف (واتساب) <span style="color:red;">*</span></label>
+                <input type="tel" id="phone" required placeholder="07XXXXXXXXX">
+            </div>
+            <div class="form-group">
+                <label>المحافظة <span style="color:red;">*</span></label>
+                <input type="text" id="city" required placeholder="مثال: بغداد, البصرة, أربيل...">
+            </div>
+            <div class="form-group">
+                <label>المنطقة أو أقرب نقطة دالة <span style="color:red;">*</span></label>
+                <input type="text" id="area" required placeholder="المنطقة، الشارع، معلم قريب">
+            </div>
+            <button type="submit" class="submit-btn">
+                <i class="fab fa-whatsapp"></i> تأكيد الحجز عبر واتساب
+            </button>
+        </form>
+        <p style="text-align:center; margin-top:15px;">✅ الدفع عند الاستلام – توصيل سريع لجميع محافظات العراق</p>
+    </div>
+    <footer>
+        © 2025 متجر بايدر – جميع الحقوق محفوظة | للتسويق الإلكتروني
+    </footer>
+</div>
+
+<script>
+    // ------------------- إدارة الصورة والفيديو -------------------
+    const mediaContainer = document.getElementById('mediaContainer');
+
+    // تغيير الصورة (حتى 5 ميجابايت)
+    document.getElementById('changeImageBtn').addEventListener('click', () => {
+        const input = document.createElement('input');
+        input.type = 'file';
+        input.accept = 'image/*';
+        input.onchange = (e) => {
+            const file = e.target.files[0];
+            if (file && file.size <= 5 * 1024 * 1024) {
+                const url = URL.createObjectURL(file);
+                mediaContainer.innerHTML = `<img id="mainMedia" src="${url}" alt="جهاز بايدر" style="width:100%; max-height:350px; object-fit:contain;">`;
+            } else if (file) {
+                alert('⚠️ حجم الصورة يتجاوز 5 ميجابايت. الرجاء اختيار صورة أصغر.');
+            }
+        };
+        input.click();
+    });
+
+    // تغيير الفيديو (حتى 650 ميجابايت)
+    document.getElementById('changeVideoBtn').addEventListener('click', () => {
+        const input = document.createElement('input');
+        input.type = 'file';
+        input.accept = 'video/mp4,video/mpeg';
+        input.onchange = (e) => {
+            const file = e.target.files[0];
+            if (file && file.size <= 650 * 1024 * 1024) {
+                const url = URL.createObjectURL(file);
+                mediaContainer.innerHTML = `<video id="mainVideo" controls autoplay muted style="width:100%; max-height:350px; object-fit:contain;"><source src="${url}" type="video/mp4"></video>`;
+            } else if (file) {
+                alert('⚠️ حجم الفيديو يتجاوز 650 ميجابايت. الرجاء اختيار فيديو أصغر.');
+            }
+        };
+        input.click();
+    });
+
+    // ------------------- تعديل السعر (نقرتين) -------------------
+    const oldPriceSpan = document.getElementById('oldPriceDisplay');
+    const newPriceSpan = document.getElementById('newPriceDisplay');
+
+    function makeEditable(element) {
+        element.addEventListener('dblclick', () => {
+            let currentText = element.innerText.replace(' د.ع', '').trim();
+            // إزالة الفواصل
+            currentText = currentText.replace(/,/g, '');
+            const newValue = prompt('أدخل السعر الجديد (أرقام فقط):', currentText);
+            if (newValue && !isNaN(parseFloat(newValue))) {
+                element.innerText = `${parseFloat(newValue).toLocaleString()} د.ع`;
+            }
+        });
+    }
+    makeEditable(oldPriceSpan);
+    makeEditable(newPriceSpan);
+
+    // ------------------- عداد المخزون التنازلي (يبدأ 50) -------------------
+    let stock = localStorage.getItem('productStock');
+    if (stock === null) {
+        stock = 50;
+        localStorage.setItem('productStock', stock);
+    } else {
+        stock = parseInt(stock);
+    }
+    const stockSpan = document.getElementById('stockCount');
+    stockSpan.innerText = stock;
+
+    function updateStockDisplay() {
+        stockSpan.innerText = stock;
+        localStorage.setItem('productStock', stock);
+        if (stock <= 0) {
+            const submitBtn = document.querySelector('.submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.style.opacity = '0.5';
+            submitBtn.style.cursor = 'not-allowed';
+            alert('🚫 نفذت الكمية حالياً. شكراً لاهتمامك!');
+        }
+    }
+
+    // ------------------- إرسال الحجز عبر واتساب وتقليل العداد -------------------
+    const form = document.getElementById('bookingForm');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (stock <= 0) {
+            alert('المعذرة، لا توجد قطع متبقية في المخزون.');
+            return;
+        }
+
+        const fullName = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const city = document.getElementById('city').value.trim();
+        const area = document.getElementById('area').value.trim();
+
+        if (!fullName || !phone || !city || !area) {
+            alert('يرجى ملء جميع الحقول المطلوبة.');
+            return;
+        }
+
+        const oldPrice = oldPriceSpan.innerText;
+        const newPrice = newPriceSpan.innerText;
+
+        const message = `🛒 *طلب حجز جهاز بايدر*%0A` +
+                        `👤 الاسم: ${fullName}%0A` +
+                        `📞 الهاتف: ${phone}%0A` +
+                        `🏙️ المحافظة: ${city}%0A` +
+                        `📍 المنطقة: ${area}%0A` +
+                        `💰 السعر السابق: ${oldPrice}%0A` +
+                        `💵 السعر الحالي: ${newPrice}%0A` +
+                        `📦 الدفع عند الاستلام - شامل التوصيل%0A` +
+                        `✅ يرجى تأكيد الطلب`;
+
+        const whatsappUrl = `https://wa.me/9647811831007?text=${message}`;
+        window.open(whatsappUrl, '_blank');
+
+        // تقليل العداد
+        stock--;
+        updateStockDisplay();
+
+        form.reset();
+        alert(`✅ تم إرسال طلبك بنجاح! سيتم التواصل معك قريباً.\n📦 القطع المتبقية: ${stock}`);
+    });
+
+    updateStockDisplay();
+
+    // ------------------- دوال المشاركة الاجتماعية -------------------
+    function shareOnFacebook() {
+        const url = encodeURIComponent(window.location.href);
+        window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
+    }
+    function shareOnTikTok() {
+        // تيك توك لا يوفر مشاركة مباشرة عبر رابط، نوجه المستخدم لتحميل الفيديو أو نسخ الرابط
+        alert('🔁 لمشاركة المنتج على تيك توك: انسخ الرابط من شريط المتصفح وألصقه في منشور تيك توك.');
+        // بدلاً من ذلك، يمكن فتح تطبيق تيك توك إذا كان مثبتاً (لن يعمل دائماً)
+        window.open('https://www.tiktok.com/upload', '_blank');
+    }
+    function shareOnWhatsApp() {
+        const url = encodeURIComponent(window.location.href);
+        window.open(`https://api.whatsapp.com/send?text=${url}`, '_blank');
+    }
+
+    // جعل الدوال عامة للوصول من الأزرار في HTML
+    window.shareOnFacebook = shareOnFacebook;
+    window.shareOnTikTok = shareOnTikTok;
+    window.shareOnWhatsApp = shareOnWhatsApp;
+</script>
+</body>
+</html>
